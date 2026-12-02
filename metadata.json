@@ -1,0 +1,6 @@
+{
+  "name": "LavenderTask",
+  "description": "A clean, modern lavender-themed task management application for college students powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

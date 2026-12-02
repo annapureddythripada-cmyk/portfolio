@@ -11,6 +11,7 @@ export default function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
+        {/* Portfolio project updated using Git feature branch */}
         <Routes>
           <Route
             path="/login"
